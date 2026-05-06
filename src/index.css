@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", var(--font-sans);
+  
+  --color-primary: #0A2463; /* Deep Blue */
+  --color-accent: #D4AF37;  /* Gold */
+  --color-bg-base: #FFFFFF;
+  --color-text-base: #1F2937;
+  --color-text-muted: #6B7280;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-base text-text-base font-sans antialiased;
+  }
+}
+
+.gujarati-font {
+  font-family: 'Inter', sans-serif; /* Gujarati is well-supported by system fonts, but we'll ensure clean rendering */
+}
+
+/* Custom scrollbar for history */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E5E7EB;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D1D5DB;
+}

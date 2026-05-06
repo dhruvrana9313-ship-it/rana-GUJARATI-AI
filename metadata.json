@@ -1,0 +1,6 @@
+{
+  "name": "Rana Gujarati AI",
+  "description": "Professional AI-powered Gujarati translation and transcription service with voice support.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["Translation", "Speech-to-Text", "Text-to-Speech"]
+}
